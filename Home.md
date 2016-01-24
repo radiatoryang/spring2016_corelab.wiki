@@ -1,4 +1,5 @@
-### STUDENTS: DO NOT EDIT THIS TOP PART OF THE WIKI PAGE
+#### Parsons School for Design BFADT class "Core Lab Collaboration: Game", Spring 2016
+#### STUDENTS: DO NOT EDIT THIS TOP PART OF THE WIKI PAGE
 
 ### JOIN THE CLASS SLACK: https://spring2016-bfadtgame.slack.com
 - use your first name as your username
