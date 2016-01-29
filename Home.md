@@ -22,3 +22,15 @@
 ***
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
+
+# WEEK 1B HOMEWORK, due Feb 1st
+### "poetic landscape"
+- using the Unity Terrain tool, make a landscape
+- add fog
+- make a custom skybox
+- add custom music (school-appropriate)
+- import a custom font (www.dafont.com)
+- compose or paste a fitting poem or lyrics (cite the author if you didn't write it)
+- static camera, no player controllers or input allowed
+### complete the worksheet / handout, we'll go over it next week
+### read the "The Door Problem" http://www.lizengland.com/blog/2014/04/the-door-problem/
