@@ -17,6 +17,13 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 3
+- read "What do prototypes prototype"
+- work on your project prototypes
+
+# WEEK 2
+- work on your initial prototypes
+
 # WEEK 1B HOMEWORK, due Feb 1st
 
 ### "poetic landscape"
