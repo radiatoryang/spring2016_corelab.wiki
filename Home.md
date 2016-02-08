@@ -18,7 +18,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
 # WEEK 3
-- read "What do prototypes prototype"
+- read "What do prototypes prototype" http://uwdata.github.io/hcid520/readings/Houde-Prototypes.pdf
 - work on your project prototypes
 
 # WEEK 2
